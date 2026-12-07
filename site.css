@@ -29,7 +29,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,20,32,.96);color:#fff
 .cell b{font-size:12px;color:var(--muted);letter-spacing:.08em}
 .cell h3{font-size:22px;margin:8px 0 12px;letter-spacing:-.02em}
 .cell p{color:#5f6a75;line-height:1.5;margin:0}
-.cell.key{background:var(--ink);color:#fff}.cell.key p{color:#b6c0ca}.cell.key b{color:#9fb3c6}
+.cell.key{background:var(--ink);color:#fff}
+#formats .cell.key{grid-column:span 2}.cell.key p{color:#b6c0ca}.cell.key b{color:#9fb3c6}
 .note{margin:28px 0 0;color:var(--muted);font-size:16px;line-height:1.55;max-width:760px}.note strong{color:var(--ink)}
 .cases{margin-top:45px;border-top:1px solid #314151}
 .case{border-bottom:1px solid #314151;padding:28px 0}
@@ -77,6 +78,7 @@ footer nav{display:flex;gap:20px}footer nav a{color:#dce3e9}
 }
 @media(max-width:520px){
  .metrics,.grid3{grid-template-columns:1fr}.metric{padding:20px}
+ #formats .cell.key{grid-column:auto}
  .case>summary{grid-template-columns:1fr}.case-num{padding:0}.case-value{text-align:left;font-size:24px}
  .case-body{padding:16px 0 0}
  .review{padding:24px}
