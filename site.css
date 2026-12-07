@@ -30,7 +30,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,20,32,.96);color:#fff
 .cell h3{font-size:22px;margin:8px 0 12px;letter-spacing:-.02em}
 .cell p{color:#5f6a75;line-height:1.5;margin:0}
 .cell.key{background:var(--ink);color:#fff}
-#formats .grid3{grid-template-columns:repeat(4,1fr)}#formats .cell.key{grid-column:1/-1;min-height:0}.cell.key p{color:#b6c0ca}.cell.key b{color:#9fb3c6}
+#formats .grid3{grid-template-columns:repeat(4,1fr)}#formats .cell.key{grid-column:1/-1;min-height:0;background:#fff;color:inherit}#formats .cell.key p{color:#5f6a75}#formats .cell.key b{color:var(--muted)}#formats .cell.key .badge{border-color:var(--ink);color:var(--ink)}.cell.key p{color:#b6c0ca}.cell.key b{color:#9fb3c6}
 .note{margin:28px 0 0;color:var(--muted);font-size:16px;line-height:1.55;max-width:760px}.note strong{color:var(--ink)}
 .cases{margin-top:45px;border-top:1px solid #314151}
 .case{border-bottom:1px solid #314151;padding:28px 0}
